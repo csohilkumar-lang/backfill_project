@@ -1,0 +1,128 @@
+# SIMPLE STEP-BY-STEP COMMANDS TO CREATE GIT REPO
+
+# ============================================
+# OPTION 1: Use the Setup Script (Easiest)
+# ============================================
+
+# 1. Download the setup script (setup_backfill_repo.sh)
+# 2. Make it executable:
+chmod +x setup_backfill_repo.sh
+
+# 3. Run it:
+./setup_backfill_repo.sh
+
+# 4. Then follow the instructions it prints
+
+
+# ============================================
+# OPTION 2: Manual Setup (Copy-Paste Commands)
+# ============================================
+
+# Step 1: Create directory
+mkdir backfill_project
+cd backfill_project
+
+# Step 2: Initialize Git
+git init
+
+# Step 3: Configure Git (replace with your info)
+git config user.name "Your Name"
+git config user.email "your.email@example.com"
+
+# Step 4: Download the 4 files I provided:
+# - README.md
+# - gitignore.txt (rename to .gitignore)
+# - backfill_template_by_hour_hh.rb
+# - backfill_clicks_raw_crs_logic.rb
+
+# Place them in the backfill_project folder
+
+# If you downloaded gitignore.txt, rename it:
+mv gitignore.txt .gitignore
+
+# Step 5: Check what files you have
+ls -la
+
+# Step 6: Add all files to Git
+git add .
+
+# Step 7: Check status
+git status
+
+# Step 8: Create first commit
+git commit -m "Initial commit: Add backfill data pipeline scripts"
+
+# Step 9: View your commit
+git log
+
+# Step 10: Rename branch to main (optional)
+git branch -M main
+
+# ============================================
+# DONE! Your Git repository is ready!
+# ============================================
+
+
+# ============================================
+# OPTION 3: Create Files Manually
+# ============================================
+
+# If you can't download files, you can copy the content:
+
+# 1. Create directory and init Git (same as above)
+mkdir backfill_project
+cd backfill_project
+git init
+
+# 2. Create .gitignore
+# Open a text editor and copy the content from gitignore.txt
+# Save as .gitignore
+
+# 3. Create README.md
+# Open a text editor and copy the content from README.md
+# Save as README.md
+
+# 4. Create Ruby files
+# Copy the content from backfill_template_by_hour_hh.rb
+# Save as backfill_template_by_hour_hh.rb
+# 
+# Copy the content from backfill_clicks_raw_crs_logic.rb
+# Save as backfill_clicks_raw_crs_logic.rb
+
+# 5. Add and commit (same as above)
+git add .
+git commit -m "Initial commit: Add backfill data pipeline scripts"
+
+
+# ============================================
+# Quick Reference
+# ============================================
+
+# Check repository status:
+git status
+
+# View commit history:
+git log
+git log --oneline
+
+# View what files are in repo:
+git ls-files
+
+# Create a new branch:
+git checkout -b feature-name
+
+# See file changes:
+git diff
+
+
+# ============================================
+# Push to GitHub (After creating repo on GitHub)
+# ============================================
+
+# 1. Create new repo on GitHub (don't initialize with README)
+
+# 2. Add remote (replace URL with yours):
+git remote add origin https://github.com/your-username/backfill_project.git
+
+# 3. Push code:
+git push -u origin main
